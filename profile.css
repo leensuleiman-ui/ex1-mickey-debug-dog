@@ -1,0 +1,346 @@
+.endorsement-section .image-block img {
+    position: relative;
+    max-height: none;
+    max-width: none;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin-top: 150px;
+}/* Section titles - Rammetto One font, 2.5vw size */
+.section-title {
+    font-family: 'Rammetto One', cursive;
+    font-size: 2.5vw;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}/*
+Mickey the Debug Dog - Profile Page
+Student Name: [Add Your Name Here]
+Student ID: [Add Your ID Here]
+GitHub Project: [Add Your GitHub Link Here]
+
+Note: Parts of this code were created with assistance from ChatGPT/Claude AI
+*/
+
+/* Reset and General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Bree Serif', serif;
+    background-image: url('background.jpg');
+    background-attachment: fixed;
+    background-repeat: repeat;
+}
+
+/* Central Container - 80% width, centered, with shadow */
+.container {
+    width: 80%;
+    margin: 3% auto;
+    background-color: white;
+    box-shadow: 0px 10px 10px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Banner Section - 350px height, banner.png background */
+.banner {
+    height: 350px;
+    background-image: url('banner.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* Profile image wrapper - positioned relative for absolute child */
+.profile-wrapper {
+    position: relative;
+    left: 2%;
+}
+
+/* Profile image - circular, 200px, white border, positioned at top 245px (70% of 350px) left -2% */
+.profile-image {
+    position: absolute;
+    top: 245px;
+    left: -2%;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 10px solid white;
+    object-fit: cover;
+}
+
+/* Main Title - Rammetto One font, 3vw size, centered, with shadow */
+.main-title {
+    font-family: 'Rammetto One', cursive;
+    font-size: 3vw;
+    text-align: center;
+    padding-top: 10px;
+    text-shadow: 3px 3px 1px #999999;
+}
+
+/* Content Sections - 5% horizontal padding, 2% vertical padding */
+.content-section {
+    padding: 2% 5%;
+    display: flex;
+    gap: 20px;
+}
+
+.text-block {
+    flex: 1;
+}
+
+.image-block {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Images in sections - max 600px height, 400px width, 30vw responsive */
+.image-block img {
+    max-height: 600px;
+    max-width: 400px;
+    width: 30vw;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Info Section - text on left, image on right */
+.info-section {
+    flex-direction: row;
+}
+
+.info-section .text-block {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-section .text-block > p {
+    margin-bottom: 25px;
+}
+
+/* Info Grid - two column layout using CSS Grid */
+.info-grid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 30px;
+    row-gap: 25px;
+    margin-top: 20px;
+    align-items: start;
+}
+
+/* Info items - use display: contents to allow grid to control layout */
+.info-item {
+    display: contents;
+}
+
+.info-item h3 {
+    font-weight: bold;
+    text-align: left;
+    padding-right: 20px;
+    line-height: 1.6;
+}
+
+.info-item p,
+.info-item ul {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.info-item ul {
+    margin-left: 20px;
+}
+
+/* Endorsement Section - image on left, text on right, clouds.webp background */
+.endorsement-section {
+    flex-direction: row;
+    background-image: url('clouds.webp');
+    background-repeat: repeat;
+    position: relative;
+}
+
+.endorsement-section .text-block {
+    flex: 1;
+    order: 2;
+    z-index: 1;
+}
+
+.endorsement-section .image-block {
+    flex: 1;
+    order: 1;
+    position: relative;
+    align-items: flex-start;
+}
+
+.endorsement-section .image-block img {
+    position: relative;
+    max-height: none;
+    max-width: none;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin-top: 80px;
+}
+
+/* Endorsement section title - centered, 2.5vw */
+.endorsement-section .section-title {
+    font-family: 'Rammetto One', cursive;
+    font-size: 2.5vw;
+    text-align: center;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* Endorsement blocks - white background, left border 10px #cccaca, 15px padding */
+.endorsement {
+    background-color: white;
+    border-left: 10px solid #cccaca;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.endorsement p {
+    margin: 0;
+    line-height: 1.6;
+    text-align: left;
+}
+
+/* Endorsement divider - 40% width horizontal line, left aligned */
+.endorsement-divider {
+    width: 40%;
+    margin: 15px 0;
+    border: none;
+    border-top: 1px solid #999999;
+}
+
+/* Endorser name - italic style, left aligned */
+.endorser-name {
+    font-style: italic;
+    color: #333333;
+    text-align: left;
+}
+
+/* Friends Section - column layout, title centered */
+.friends-section {
+    flex-direction: column;
+    background-color: white;
+}
+
+.friends-section .text-block {
+    width: 100%;
+    text-align: center;
+}
+
+.friends-section .section-title {
+    text-align: center;
+}
+
+.friends-section .image-block {
+    width: 100%;
+    background-color: white;
+    padding: 20px;
+}
+
+/* Friends Grid - Flexbox layout, images distributed across width */
+.friends-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 10px;
+    background-color: white;
+}
+
+/* Friend images - 200px x 300px with 10px padding */
+.friends-grid img {
+    width: 200px;
+    height: 300px;
+    padding: 10px;
+    object-fit: cover;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+/* Footer - #5f5b5b background, centered bold text, 10px padding */
+.footer {
+    background-color: #5f5b5b;
+    color: black;
+    padding: 10px;
+    text-align: center;
+}
+
+.footer strong {
+    font-weight: bold;
+}
+
+/* Mobile Responsiveness - single column layout for screens under 768px */
+@media screen and (max-width: 768px) {
+    /* Stack all content sections vertically */
+    .content-section {
+        flex-direction: column;
+    }
+
+    /* Info section - image above text on mobile */
+    .info-section {
+        flex-direction: column-reverse;
+    }
+
+    /* Endorsement section - stack vertically, image above text */
+    .endorsement-section {
+        flex-direction: column;
+    }
+
+    /* Info grid - switch to single column on mobile */
+    .info-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .info-item {
+        display: block;
+        width: 100%;
+    }
+
+    .info-item h3 {
+        margin-bottom: 5px;
+    }
+
+    /* Friends grid - stack vertically on mobile, single column */
+    .friends-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 15px;
+    }
+
+    .friends-grid img {
+        width: 100%;
+        max-width: 200px;
+        height: 300px;
+        margin: 0 auto;
+    }
+
+    /* Scale titles responsively */
+    .main-title {
+        font-size: 6vw;
+    }
+
+    .section-title {
+        font-size: 5vw;
+    }
+
+    /* Adjust image sizes for mobile */
+    .image-block img {
+        width: 80vw;
+        max-width: 100%;
+    }
+
+    /* Smaller profile image on mobile */
+    .profile-image {
+        width: 150px;
+        height: 150px;
+        top: 200px;
+    }
+}
